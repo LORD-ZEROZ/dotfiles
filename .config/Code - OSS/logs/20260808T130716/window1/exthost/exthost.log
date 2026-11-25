@@ -1,0 +1,11 @@
+2026-08-08 13:07:19.003 [info] Extension host with pid 238708 started
+2026-08-08 13:07:19.078 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-08-08 13:07:19.124 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-08-08 13:07:19.326 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-08-08 13:07:19.342 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-08-08 13:07:19.409 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-08-08 13:07:19.560 [info] Eager extensions activated
+2026-08-08 13:07:19.658 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-08-08 13:07:19.661 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-08-08 13:07:23.055 [info] Extension host terminating: received terminate message from renderer
+2026-08-08 13:07:23.063 [info] Extension host with pid 238708 exiting with code 0

@@ -1,0 +1,13 @@
+denylist = [
+    '^https://spclient\.wg\.spotify\.com/ads/.*',
+    '^https://spclient\.wg\.spotify\.com/ad-logic/.*',
+    '^https://spclient\.wg\.spotify\.com/gabo-receiver-service/.*'
+]
+
+allowlist = [
+    '^https://api\.spotify\.com/.*',
+    '^https://.*\.scdn\.co/.*',
+    '^http://127\.0\.0\.1:.*',
+    '^http://localhost:.*',
+    '^.*\.g2\.spotify\.com$'
+]

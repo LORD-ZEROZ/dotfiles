@@ -1,0 +1,128 @@
+{
+    "appearance": {
+        "transparency": {
+            "base": 0.40297589350507984,
+            "enabled": true
+        }
+    },
+    "background": {
+        "desktopClock": {
+            "background": {
+                "enabled": false
+            },
+            "enabled": true,
+            "position": "middle-left"
+        },
+        "visualiser": {
+            "enabled": true
+        },
+        "wallpaperEnabled": true
+    },
+    "bar": {
+        "activeWindow": {
+            "compact": true,
+            "inverted": true,
+            "showOnHover": true
+        },
+        "clock": {
+            "background": false,
+            "showDate": false,
+            "showIcon": true
+        },
+        "persistent": true,
+        "popouts": {
+            "activeWindow": true
+        },
+        "scrollActions": {
+            "brightness": false,
+            "volume": false
+        },
+        "showOnHover": false,
+        "status": {
+            "showAudio": false,
+            "showKbLayout": false,
+            "showLockStatus": false,
+            "showMicrophone": false
+        },
+        "tray": {
+            "background": false,
+            "compact": false,
+            "recolour": true
+        },
+        "workspaces": {
+            "activeIndicator": true,
+            "activeTrail": true,
+            "occupiedBg": false,
+            "perMonitorWorkspaces": true,
+            "showWindows": false,
+            "showWindowsOnSpecialWorkspaces": true,
+            "shown": 4
+        }
+    },
+    "dashboard": {
+        "resourceUpdateInterval": 1000,
+        "showClockSeconds": false
+    },
+    "general": {
+        "apps": {
+            "explorer": [
+                "dolphin"
+            ],
+            "terminal": [
+                "kitty"
+            ]
+        }
+    },
+    "launcher": {
+        "enableDangerousActions": true,
+        "enabled": true,
+        "useFuzzy": {
+            "actions": true,
+            "apps": true,
+            "schemes": true,
+            "variants": true,
+            "wallpapers": true
+        },
+        "vimKeybinds": true
+    },
+    "paths": {
+        "mediaGif": "/home/lord-zero/Pictures/CaelestiaGifs/reze-dance.gif"
+    },
+    "services": {
+        "brightnessIncrement": 0.1,
+        "defaultPlayer": "Spotify",
+        "gpuType": "Auto",
+        "lyricsBackend": "Auto",
+        "smartScheme": true,
+        "useTwelveHourClock": true,
+        "visualiserBars": 60
+    },
+    "session": {
+        "commands": {
+            "logout": [
+                "hyprctl",
+                "dispatch",
+                "hl.dsp.exit()"
+            ],
+            "reboot": [
+                "systemctl",
+                "reboot"
+            ],
+            "shutdown": [
+                "systemctl",
+                "poweroff"
+            ]
+        },
+        "enabled": true
+    },
+    "sidebar": {
+        "enabled": true
+    },
+    "utilities": {
+        "toasts": {
+            "capsLockChanged": false,
+            "nowPlaying": false,
+            "numLockChanged": false
+        }
+    }
+}

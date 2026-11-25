@@ -1,0 +1,711 @@
+migration_level: 58
+general:
+  displayName: ""
+  language: en-US
+  keybindings:
+    search:
+      - ctrlKey
+      - KeyF
+    home:
+      - ctrlKey
+      - KeyH
+    listenNow:
+      - ctrlKey
+      - KeyL
+    browse:
+      - ctrlKey
+      - KeyN
+    recentlyAdded:
+      - ctrlKey
+      - Digit1
+    librarySongs:
+      - ctrlKey
+      - Digit2
+    libraryAlbums:
+      - ctrlKey
+      - Digit3
+    libraryArtists:
+      - ctrlKey
+      - Digit4
+    immersiveMode:
+      - ctrlKey
+      - KeyP
+    commandCenter:
+      - shiftKey
+      - Space
+    miniPlayer:
+      - ctrlKey
+      - KeyK
+  collapsedItems: []
+  closeToTray: false
+  promptOnClose: false
+  warnBeforeQueueOverride: true
+  onStartup: resumeLastSession
+  startupPage: /new-tab
+  checkForMarketplaceUpdates: true
+  jumpListClickPlays: false
+  preventSystemSleep: false
+  preventDisplaySleep: false
+performance:
+  powerSaverOnBattery: true
+  preloadSidebarPages: idle
+  reduceEffects: auto
+  graphicsAcceleration: auto
+  gpuSwitchRecord: null
+accessibility:
+  boldText: false
+  uiScale: 1
+  highContrast: false
+  forceFocusVisible: false
+  reducedMotion: false
+  motionIntensity: normal
+  cardMotion: false
+  libraryAddAnimation: pulse
+  sounds:
+    enabled: false
+    volume: 0.4
+    pack: default
+    hoverEnabled: false
+audio:
+  volume: 1
+  volumeStep: 0.01
+  exponentialVolume: true
+  maxVolume: 1
+  atmos:
+    enabled: true
+    binaural: true
+    devicePreferences: {}
+  crossfade:
+    enabled: true
+    durationSec: 5
+    skipEnabled: false
+    tempoSensitivity: 0.6
+    loudnessSensitivity: 0.75
+    exclusions:
+      albums: false
+      playlists: false
+      djMixes: true
+      liveAlbums: true
+      autoplayContinuation: false
+  automix:
+    enabled: true
+    spectralSeparation: 0.7
+    vocalGuard: true
+    tempoAlign: false
+    normalizeDurationMs: 4000
+    exclusions:
+      albums: false
+      playlists: false
+      djMixes: true
+      liveAlbums: true
+      autoplayContinuation: false
+  occlusion:
+    mode: off
+  radio:
+    mode: off
+    amplify: 0
+    processing: 100
+    stereoBlend: 100
+    bandwidthLimit: true
+  volumeDisplaySPL:
+    enabled: false
+    calibration: 90
+  equalizer:
+    enabled: false
+    preset: default
+    frequencies:
+      - 32
+      - 63
+      - 125
+      - 250
+      - 500
+      - 1000
+      - 2000
+      - 4000
+      - 8000
+      - 16000
+    gain:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    Q:
+      - 0.707
+      - 0.707
+      - 0.707
+      - 0.707
+      - 0.707
+      - 0.707
+      - 0.707
+      - 0.707
+      - 0.707
+      - 0.707
+    mix: 1
+    vibrantBass: 0
+    userGenerated: false
+  showBitrateBadge: false
+  ciderAudio:
+    enabled: true
+    showInToolbar: false
+    showBadges: true
+    ciderPPE: true
+    ciderPPE_value: MAIKIWI
+    staticOptimizer:
+      state: false
+      lock: false
+    lastNode: n1
+    firstNode: spatial
+    opportunisticCorrection_state: OFF
+    atmosphereRealizer1: true
+    atmosphereRealizer1_value: NATURAL_STANDARD
+    atmosphereRealizer2: true
+    atmosphereRealizer2_value: Z3600
+    spatial: true
+    spatialProfile: maikiwinewer
+  normalization: true
+  normalizationTargetLufs: -14
+  playbackSpeed:
+    enabled: false
+    rate: 1
+    keepPitch: false
+    reverb: false
+  deviceOutput: default
+  hostAudioCapture:
+    mode: off
+    deviceId: default
+    gainDb: 0
+    autoEnable: false
+    autoApps: []
+    exclusive:
+      sampleRate: 0
+      bitDepth: 0
+visual:
+  appearance: dark
+  layoutType: mojave-if
+  layoutView: HHh LpR FFf
+  useAdaptiveColors: false
+  useEmotionEngine: true
+  paletteContrast: standard
+  matchPageToArtwork: true
+  matchPageGlow: true
+  largeHeaderTitle: true
+  adaptiveColorPercent: 10
+  viewTransitions: true
+  prefersReducedMotion: false
+  windowSize:
+    - 1024
+    - 640
+  windowPosition:
+    - 0
+    - 0
+  titleBarStyle: native
+  artworkLoadingMethod: lazy
+  artworkBlurMap:
+    fpsLimit: 60
+    renderer: auto
+    lowerFpsOnBlur: true
+  backgroundBlurMap:
+    enabled: false
+    src: ""
+    filter:
+      blur: 128
+      saturate: 200
+      brightness: 10
+      contrast: 100
+  immersive:
+    useAnimatedBackground: true
+    useAnimatedArtwork: true
+    backgroundType: default
+    layoutType: default
+    layoutTypePortrait: sonoma
+    maxBackgroundBrightness: 50
+    enableHDR: true
+    hdrBoostScale: 1
+    useBackgroundBPM: true
+    startFullscreen: false
+    filter:
+      saturate: 180
+      contrast: 1.3
+    fsrUpscale:
+      enabled: false
+      forceAlways: false
+      thresholdYear: 2010
+      sharpness: 0.5
+    ultraHdr:
+      enabled: false
+      profile: natural
+      intensity: 0.7
+      headroom: 2
+  customCSS: ""
+  lyricSpeedMultiplier: 1
+  scalingFactor: 1
+  fonts:
+    main: Host Grotesk
+    lyrics: Figtree
+  verticalDrawerMode: auto
+  overlayDrawer: false
+  scrollbarType: native
+  vibrancyMode: mica
+  acrylicDarkValue: 0.5
+  pauseAnimatedOnBlur: true
+  sweetener:
+    useImmersiveBG: false
+    immersiveBGStyle: lite
+    immersive_bg_fps: 25
+    immersive_lower_fps_on_blur: true
+    immersive_bg_filter:
+      blur: 128
+      saturate: 100
+      brightness: 60
+      contrast: 100
+  ui_custom:
+    useSystemAccentColor: false
+    customAccentColor: false
+    customAccentColorValue: "#fa2d48"
+    customTintColor: false
+    customTintColorValue: "#fa2d48"
+    customTintColorRatio: 0.5
+  ultraWide: false
+  sizing: default
+  transparency: false
+  forceViewportRounding: true
+  headerStyle: default
+  artistHeaderAlignment: left
+  contextMenuIcons: all
+  xrOverlay:
+    enabled: false
+    backend: auto
+    summon: head
+    wrist: left
+    panels: []
+ui:
+  chromeTopWidget: search
+  leftDrawerOverlay: false
+  windowControlOverride: default
+  mainMenuPosition: left
+  forceMPWindowControls: false
+components:
+  Sidebar:
+    Style: default
+    MergeAppleMusicPlaylists: false
+  SidebarPlaylist:
+    ShowArtwork: true
+  PlaylistTimeMachine:
+    maxEntries: 10
+  Search:
+    SearchType: default
+  FloatingSearch:
+    BlurBackground: false
+    ClearSearchOnClose: false
+  AddToPlaylist:
+    RecentsLimit: 3
+  AMProgressBar:
+    iOSStyle: true
+    useAccentColor: false
+  AMVolumeSlider:
+    iOSStyle: false
+  ImmersiveSonoma:
+    UseRadialMask: true
+    LyricArc: true
+  ImmersiveSolarium:
+    MaskType: radial
+    LyricsType: full
+    AspectRatio: 16/9
+    QueueIsDrawer: false
+    MaskYPosition: 50
+  ImmersiveMinimal:
+    ArtworkSize: 100
+  ImmersiveSpectrumDeck:
+    BandCount: 24
+    ColorMode: artwork
+    ShowReflection: true
+    ShowPeakHold: true
+    ShowBloom: true
+    BloomIntensity: 0.6
+    Brightness: 1
+    LayoutMode: perspective
+    ShowGrid: true
+    ShowSun: true
+    ShowArtwork: false
+  Immersive:
+    StartTab: queue
+    MaxLyricSize: 70
+    KeepCompletedLyrics: false
+    ControlsTimeout: 1
+    ArtworkHighlight: true
+    HideSidePanelWhenNoLyrics: false
+    EnableTransparency: false
+    TransparencyValue: 1
+    CustomImagePath: ""
+    CustomImageFilter:
+      blur: 0
+      saturate: 100
+      brightness: 100
+      contrast: 100
+    CustomImageMixValue: 0.5
+    GlowEffectOnActiveLyrics: true
+  SimpleImmersiveBGArtwork:
+    UseMask: true
+    filter:
+      blur: 0
+      saturate: 280
+      brightness: 50
+      contrast: 100
+  MediaItem:
+    AnimateArtworkOnHover: false
+  MediaItemArtwork:
+    DisableImageFadeIn: false
+    Highlights: true
+  PlaylistsPage:
+    iOSLayout: false
+    iOSLayoutAlways: false
+    editorialLayout: false
+    editorialPreference:
+      - bannerUber
+      - storeFlowcase
+      - subscriptionHero
+      - originalFlowcaseBrick
+  CompactSidebar:
+    size: small
+    align: top
+  Window:
+    TitleBarControlSize: large
+  ListItemProvider:
+    fetchAttributes: true
+  MiniPlayer:
+    AnimatedArtwork: false
+    allowResizing: false
+    userTallHeight: null
+    skin: cider-square
+  Glaze:
+    Type: liquid-glass
+  MojaveLayouts:
+    PlayerType: glass
+    ShowQuickActions: true
+    WindowingMode: auto
+    PrecisionScrollSpeed: 0.7
+    FloatingPlayer: true
+    FloatingPlayerPadding: 12
+    FloatingPlayerRadius: 13
+    LCDChromaticAberration: false
+    LCDChromaticAberrationIntensity: 0.04
+    PlayerMaterial: default
+    LiquidGlassPlayer: true
+    LiquidGlassScrollPerf: true
+  AMPLCD:
+    Style: glass
+  RichAlbumGrid:
+    ScrollToPosition: top
+    DisableScrollAnimation: false
+    AlwaysNavigateToPage: false
+  ThreeDQueue:
+    Style: default
+  PlayingIndicator:
+    useRealtimeVisualizer: false
+  SidebarProfile:
+    Enabled: true
+    HasMainMenu: false
+    HandleVisible: true
+    NameVisible: true
+  ImmersiveSingAlong:
+    CustomCSS: >
+      .lyric_fade-enter-active {
+        transition: 0.5s var(--ease_smoothEase), opacity 1s var(--ease_smoothEase),
+          transform 1s var(--ease_smoothEase), filter 0.36s var(--ease_smoothEase) !important;
+      }
+
+      .lyric_fade-leave-active {
+        transition: 0.5s var(--ease_smoothEase), opacity 0.5s var(--ease_smoothEase),
+          transform 1s var(--ease_smoothEase), filter 0.5s var(--ease_smoothEase) !important;
+      }
+
+      .lyric_fade-enter-from {
+        opacity: 0;
+        transform: translateY(25%) perspective(300px) translateZ(-50px) !important;
+        filter: blur(10px);
+      }
+
+      .lyric_fade-leave-to {
+        opacity: 0;
+        transform: translateY(-25%) perspective(300px) translateZ(-50px) rotateX(0deg) !important;
+        filter: blur(10px);
+      }
+    CustomCSSEnabled: false
+    PlayerIdleBehavior: hide
+  Concerts:
+    Radius: 100
+    RadiusUnit: imperial
+    SortBy: date
+    ShowInSidebar: true
+  Podcasts:
+    ShowInSidebar: true
+  Geolocation:
+    Enabled: false
+    lat: null
+    lon: null
+    displayName: ""
+    placeId: null
+  MusicVideoPlayer:
+    ShowBadgeWhenAvailable: true
+    PinMaxResolution: true
+    PrefetchOnHover: true
+    PrefetchSegmentsOnHover: false
+  HeaderSearch:
+    NoRedirectOnSelect: false
+caching:
+  LibraryAlbums: true
+  Content: true
+  ArtistChips: true
+  Home: true
+lyrics:
+  timeOffset: 0
+  fpsLimit: 60
+  thirdPartySources: true
+  scaleOnAny: false
+  characterFlow: false
+  singEngine: waapi
+  lineStaggering: true
+  lineStaggeringImmersive: true
+  singLyricsEverywhere: false
+  translationEnabled: false
+  translationLanguage: en
+  defaultProvider: auto
+  preferUserLyrics: true
+  pinYourLyrics: false
+  profileUpgradeDismissedFor: 0
+  translationMode: manual
+  showDualLanguage: true
+  pronunciationEnabled: false
+  showTimestamps: true
+  timestampStyle: ring
+  localeOverrides: {}
+  trackOverrides:
+    "1836134453":
+      provider: apple
+      trackName: Oorum Blood (From "Dude")
+      artistName: Sai Abhyankkar, Paal Dabba, bebhumika & Deepthi Suresh
+  style:
+    enabled: false
+    easingFunction: ""
+    easingFunctionImmersive: ""
+    duration: 0.5
+    durationImmersive: 1
+advanced:
+  flags: []
+  disableLogging: false
+  enableMediaItemInspect: false
+  disableLargeRequestOffloading: true
+  testing:
+    musicVideos: false
+    localMusicProvider: false
+    sid: false
+connectivity:
+  playbackNotifications: true
+  webSockets:
+    enabled: true
+  apiTokensRequired: true
+  apiTokens: []
+  parties:
+    enabled: true
+    displayName: ""
+    avatarDataUri: ""
+    avatarCustomized: false
+    defaultTransportMode: host
+    defaultQueueMode: open
+    driftThresholdMs: 750
+  discord:
+    enabled: true
+    client: Cider
+    clearOnPause: true
+    stateFormat: "{artist}"
+    detailsFormat: "{title}"
+    timestampFormat: remaining
+    buttons: []
+    useAnimatedArtwork: false
+    showAlbum: true
+    showArtist: true
+    showMultipleArtists: true
+    smallImage: artists
+    largeImage: animated
+    artistImageSource: apple
+  scrobbler:
+    services:
+      lastfm:
+        enabled: true
+        loggedIn: false
+        username: ""
+      librefm:
+        enabled: false
+        loggedIn: false
+        username: ""
+      maloja:
+        enabled: false
+        loggedIn: false
+        username: ""
+        baseUrl: ""
+      listenbrainz:
+        enabled: false
+        loggedIn: false
+        username: ""
+    settings:
+      scrobbleTrigger: either
+      scrobbleDelay: "50"
+      scrobbleAbsoluteSeconds: 240
+      minDurationSeconds: 30
+      maxDurationSeconds: 0
+      removeFeat: both
+      removeExtension: false
+      useAlbumArtist: false
+      cleanRemaster: true
+      cleanEdition: false
+      cleanLive: false
+      rewriteRules: []
+      blacklistArtists: []
+      blacklistAlbums: []
+      blacklistGenres: []
+      updateNowPlaying: true
+      loveSync: false
+  atmosRatings:
+    enabled: true
+appleMusic:
+  enabled: true
+  drmSystem: default
+  animatedArtwork: true
+  catalogAnimatedArtwork: false
+  animatedArtworkEngine: native
+  animatedArtworkQuality: auto
+  showUserInfo: true
+  seamlessAudioTransitions: true
+  showStorefrontWarning: false
+  popularityThreshold: 0.6
+  backgroundRefreshTime: 60
+  showBPM: false
+  language: auto
+  storefront: in
+  noPlayingAction: play-recent-tracks
+  lyrics:
+    singLyrics: true
+    staticLyrics: false
+  libraryAlbums:
+    sortBy: none
+    order: asc
+  recentlyAdded:
+    sortBy: none
+    order: asc
+  librarySongs:
+    sortBy: none
+    order: desc
+    showArtwork: false
+    itemSize: default
+    columnWidths: {}
+    queueLimit: 100
+  libraryPlaylists:
+    sortBy: none
+    order: asc
+  smartPlaylists:
+    enabled: true
+    perPlaylistMinIntervalMinutes: 10
+    refreshOnView: true
+  home:
+    pinnedItems: []
+    pinnedItemsViewType: list
+    sectionsOrder:
+      - pinnedItems
+      - recentlyPlayed
+      - artistFeed
+      - moodRecommendations
+      - madeForYou
+      - fromShazam
+      - friendsListeningTo
+    buttonLocation: sidebar
+    lastSelectedMood: Feel Good
+    artwork:
+      enabled: false
+      url: ""
+      video: false
+      position: center
+    layoutMode: classic
+    bento:
+      layout: []
+      columns: 6
+      narrowBreakpoint: 720
+      showGreeting: true
+      cardBackgrounds: false
+      revision: 0
+    followedArtists: []
+  browse:
+    hideHeroItems: false
+    moveUpLinks: false
+    contentFilter:
+      enabled: false
+      keywords: []
+      hideAppleRecommends: false
+  useAMPComponents: {}
+  podcasts:
+    following: []
+  deadCatalogIds:
+    sid: ""
+    ids: {}
+casting:
+  enabled: false
+  chromecast:
+    enabled: false
+    lyrics: false
+queue:
+  smartQueue:
+    useByDefault: false
+  autoRemoveDisliked: false
+  filterDislikedOnAdd: false
+  autoplayByDefault: false
+  restoreLastQueue: true
+remote:
+  enabled: false
+  autostartTunnel: true
+  tunnelUUID: ""
+updates:
+  updateChannel: stable
+  checkForUpdates: true
+debug:
+  mklite: false
+  bgDiagnostics: false
+notifications:
+  categories: {}
+  mutedSources: []
+  history:
+    persist: true
+    cap: 200
+assistant:
+  sid:
+    inEdit: true
+    inNewPlaylist: true
+    inPlayer: true
+    inImmersive: true
+    bubbleInPlayer: true
+    bubblePlacement: top
+    bubbleSize: regular
+    nods: true
+    engine: gemma
+    model: e4b
+    setDirection: warmUp
+    setDiscover: 0.35
+    setStayInKey: true
+    playlistsShaped: 0
+    songsFound: 0
+DVTCfg: {}
+snippets:
+  css:
+    installed: []
+LocalMusicSettings:
+  AudioEngine: webaudio
+  ScanFolders: []
+  InferArtworkFromNearbyImages: true
+  Components:
+    SongsPage: {}
+    AlbumPage:
+      ViewType: grid

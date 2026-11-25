@@ -1,0 +1,61 @@
+{
+    "appearance": {
+        "font": {
+            "family": {
+                "sans": "Adwaita Sans"
+            }
+        },
+        "transparency": {
+            "base": 0.40297589350507984,
+            "enabled": true
+        }
+    },
+    "background": {
+        "desktopClock": {
+            "background": {
+                "enabled": false
+            },
+            "enabled": true,
+            "position": "middle-left"
+        },
+        "visualiser": {
+            "enabled": true
+        }
+    },
+    "bar": {
+        "activeWindow": {
+            "compact": true,
+            "inverted": true
+        },
+        "clock": {
+            "background": true,
+            "showDate": false,
+            "showIcon": true
+        },
+        "popouts": {
+            "activeWindow": true
+        },
+        "scrollActions": {
+            "brightness": false,
+            "volume": false
+        },
+        "workspaces": {
+            "activeIndicator": true,
+            "occupiedBg": false,
+            "showWindows": false
+        }
+    },
+    "dashboard": {
+        "resourceUpdateInterval": 100
+    },
+    "launcher": {
+        "enableDangerousActions": true,
+        "useFuzzy": {
+            "actions": true,
+            "apps": true,
+            "schemes": true,
+            "variants": true,
+            "wallpapers": true
+        }
+    }
+}

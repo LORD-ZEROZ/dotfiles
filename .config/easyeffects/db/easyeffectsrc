@@ -1,0 +1,26 @@
+[EffectsPipelines]
+bypass=true
+linkDelay=1
+useCubicVolumes=true
+
+[Presets]
+lastLoadedOutputPreset=Dolby Atmos
+
+[StreamInputs]
+inputDevice=alsa_input.pci-0000_05_00.6.analog-stereo
+visiblePage=pluginsPage
+
+[StreamOutputs]
+mostUsedPresets=Dolby Atmos,Perfect EQ,Bass Enhancing + Perfect EQ,Bass Enhancing + Perfect EQ - Low Latency,Speaker Sync
+outputDevice=alsa_output.pci-0000_05_00.6.analog-stereo
+plugins=equalizer#0,bass_enhancer#0,stereo_tools#0,reverb#0,convolver#0
+usedPresets=Dolby Atmos:12,Perfect EQ:7,Bass Enhancing + Perfect EQ:6,Bass Boosted:3,Advanced Auto Gain:2,Speaker Sync:3,Boosted:2,Bass Enhancing + Perfect EQ - Low Latency:3,Laptop:1
+visiblePage=pluginsPage
+visiblePlugin=convolver#0
+
+[Window]
+autostartOnLogin=true
+height=1138
+presetsAutoloadInterval=500
+visiblePipeWirePage=testSignalsPage
+width=1808

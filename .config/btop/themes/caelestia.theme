@@ -1,0 +1,83 @@
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]=#040404
+
+# Main text color
+theme[main_fg]=#e6e1df
+
+# Title color for boxes
+theme[title]=#e6e1df
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]=#d2c5b1
+
+# Background color of selected item in processes box
+theme[selected_bg]=#090909
+
+# Foreground color of selected item in processes box
+theme[selected_fg]=#d2c5b1
+
+# Color of inactive/disabled text
+theme[inactive_fg]=#979086
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]=#c5c8b7
+
+# Background color of the percentage meters
+theme[meter_bg]=#979086
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]=#c5c8b7
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]=#ffad7f
+theme[mem_box]=#fcde76
+theme[net_box]=#ecb476
+theme[proc_box]=#75cf9d
+
+# Box divider line and small boxes line color
+theme[div_line]=#4b463e
+
+# Temperature graph color (Green -> Yellow -> Red)
+theme[temp_start]=#fcde76
+theme[temp_mid]=#ffefd7
+theme[temp_end]=#f1a347
+
+# CPU graph colors (Teal -> Sapphire -> Lavender)
+theme[cpu_start]=#efe18c
+theme[cpu_mid]=#b3d27e
+theme[cpu_end]=#ffbcbb
+
+# Mem/Disk free meter (Mauve -> Lavender -> Blue)
+theme[free_start]=#ffad7f
+theme[free_mid]=#ffbcbb
+theme[free_end]=#75cf9d
+
+# Mem/Disk cached meter (Sapphire -> Blue -> Lavender)
+theme[cached_start]=#b3d27e
+theme[cached_mid]=#75cf9d
+theme[cached_end]=#ffbcbb
+
+# Mem/Disk available meter (Peach -> Maroon -> Red)
+theme[available_start]=#f6c680
+theme[available_mid]=#ecb476
+theme[available_end]=#f1a347
+
+# Mem/Disk used meter (Green -> Teal -> Sky)
+theme[used_start]=#fcde76
+theme[used_mid]=#efe18c
+theme[used_end]=#e1df87
+
+# Download graph colors (Peach -> Maroon -> Red)
+theme[download_start]=#f6c680
+theme[download_mid]=#ecb476
+theme[download_end]=#f1a347
+
+# Upload graph colors (Green -> Teal -> Sky)
+theme[upload_start]=#fcde76
+theme[upload_mid]=#efe18c
+theme[upload_end]=#e1df87
+
+# Process box color gradient for threads, mem and cpu usage (Sapphire -> Lavender -> Mauve)
+theme[process_start]=#b3d27e
+theme[process_mid]=#ffbcbb
+theme[process_end]=#ffad7f

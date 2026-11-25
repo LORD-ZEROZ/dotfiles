@@ -1,0 +1,17 @@
+chromeFlags: []
+v8OptimizeForSize: true
+forceSteamDeck: false
+enableTrayIcon: true
+hardwareAcceleration: default
+smoothScrolling: true
+linux:
+  useMpris: true
+  mprisPromoted: true
+  gtkVersion: "3"
+  ozonePlatform: x11
+macos:
+  enableVibrancy: true
+  vibrancyType: sidebar
+useProxy: false
+proxyServer: ""
+proxyPAC: ""

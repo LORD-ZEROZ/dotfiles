@@ -1,0 +1,7 @@
+2026-08-08 13:07:17.071 [info] StorageMainService: creating application shared storage
+2026-08-08 13:07:17.228 [info] [shared storage] Creating shared storage database at '/home/lord-zero/.vscode-oss-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-08-08 13:07:17.230 [info] [shared storage] Initializing fallback application storage (path: /home/lord-zero/.config/Code - OSS/User/globalStorage/state.vscdb)
+2026-08-08 13:07:17.239 [info] [shared storage] Fallback application storage initialized with 58 items
+2026-08-08 13:07:17.242 [info] update#setState disabled
+2026-08-08 13:07:17.243 [info] update#ctor - updates are disabled as there is no update URL
+2026-08-08 13:07:23.069 [info] Extension host with pid 238708 exited with code: 0, signal: unknown.

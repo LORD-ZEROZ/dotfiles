@@ -1,0 +1,4 @@
+2026-08-08 13:07:18.257 [info] Started local extension host with pid 238708.
+2026-08-08 13:07:18.304 [error] [vscode.mermaid-markdown-features]: Extension 'vscode.mermaid-markdown-features' CANNOT use 'legacyToolReferenceFullNames' without the 'chatParticipantPrivate' API proposal enabled
+2026-08-08 13:07:18.633 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-08-08 13:07:21.176 [info] [perf] Render performance baseline is 24ms

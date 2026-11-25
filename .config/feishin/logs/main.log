@@ -1,0 +1,59 @@
+2026-11-11T17:42:47.836Z INFO  [main]     settings migrate from 0.0.0 → >=0.21.2
+2026-11-11T17:42:47.842Z INFO  [main]     settings migrate from >=0.21.2 → >=1.0.0
+2026-11-11T17:42:48.023Z INFO  [main]     App ready {
+  arch: 'x64',
+  electron: '43.8.8',
+  ignoreCors: false,
+  ignoreSsl: false,
+  platform: 'linux',
+  version: '1.17.0'
+}
+2026-11-11T17:42:48.598Z INFO  [main]     Main window created {
+  startMinimized: false
+}
+2026-11-11T17:42:48.908Z INFO  [renderer] Initializing remote settings {
+  enabled: false,
+  port: 4333,
+  username: 'feishin'
+}
+2026-11-11T17:42:48.909Z INFO  [renderer] Playback engine {
+  playbackType: 'web'
+}
+2026-11-11T17:42:48.949Z INFO  [renderer] Server authentication invalid {
+  reason: 'No server selected'
+}
+2026-11-11T17:42:53.941Z WARN  [renderer] Differences found between renderer and main process settings {
+  mainStoreKey: 'window_window_bar_style',
+  mainValue: 'linux',
+  rendererValue: 'windows'
+}
+2026-11-11T17:42:59.551Z INFO  [main]     Main window closed
+2026-11-11T17:43:00.598Z INFO  [main]     App ready {
+  arch: 'x64',
+  electron: '43.8.8',
+  ignoreCors: false,
+  ignoreSsl: false,
+  platform: 'linux',
+  version: '1.17.0'
+}
+2026-11-11T17:43:01.251Z INFO  [main]     Main window created {
+  startMinimized: false
+}
+2026-11-11T17:43:01.629Z INFO  [renderer] Initializing remote settings {
+  enabled: false,
+  port: 4333,
+  username: 'feishin'
+}
+2026-11-11T17:43:01.630Z INFO  [renderer] Playback engine {
+  playbackType: 'web'
+}
+2026-11-11T17:43:01.631Z INFO  [renderer] Server authentication invalid {
+  reason: 'No server selected'
+}
+2026-11-11T17:43:13.356Z INFO  [main]     Main window closed
+2026-11-11T17:43:13.357Z INFO  [main]     App quitting {
+  reason: 'before-quit'
+}
+2026-11-11T17:43:13.357Z INFO  [main]     App quitting {
+  reason: 'before-quit'
+}

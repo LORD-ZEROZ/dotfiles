@@ -1,0 +1,15 @@
+2026/11/24-19:54:31.225 24c03 Reusing MANIFEST /home/lord-zero/.config/sh.cider.genten/Session Storage/MANIFEST-000001
+2026/11/24-19:54:31.225 24c03 Recovering log #27
+2026/11/24-19:54:31.225 24c03 Reusing old log /home/lord-zero/.config/sh.cider.genten/Session Storage/000027.log 
+2026/11/24-19:54:38.420 24c1b Level-0 table #31: started
+2026/11/24-19:54:38.434 24c1b Level-0 table #31: 189810 bytes OK
+2026/11/24-19:54:38.437 24c1b Delete type=0 #27
+2026/11/24-19:54:38.438 24c1b Compacting 4@0 + 1@1 files
+2026/11/24-19:54:38.457 24c1b Generated table #32@0: 99 keys, 378683 bytes
+2026/11/24-19:54:38.458 24c1b Compacted 4@0 + 1@1 files => 378683 bytes
+2026/11/24-19:54:38.460 24c1b compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/24-19:54:38.461 24c1b Delete type=2 #22
+2026/11/24-19:54:38.461 24c1b Delete type=2 #25
+2026/11/24-19:54:38.461 24c1b Delete type=2 #31
+2026/11/24-19:54:38.461 24c1b Delete type=2 #19
+2026/11/24-19:54:38.461 24c1b Delete type=2 #28

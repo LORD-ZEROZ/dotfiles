@@ -1,0 +1,12 @@
+2026-08-12 01:06:56.683 [info] Extension host with pid 11701 started
+2026-08-12 01:06:56.757 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-08-12 01:06:56.777 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-08-12 01:06:56.820 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-08-12 01:06:56.825 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-08-12 01:06:56.882 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-08-12 01:06:56.970 [info] Eager extensions activated
+2026-08-12 01:06:57.035 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-08-12 01:06:57.037 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-08-12 01:06:57.050 [info] ExtensionService#_doActivateExtension soramanew.caelestia-vscode-integration, startup: false, activationEvent: 'onStartupFinished'
+2026-08-12 01:07:42.836 [info] Extension host terminating: received terminate message from renderer
+2026-08-12 01:07:42.844 [info] Extension host with pid 11701 exiting with code 0
